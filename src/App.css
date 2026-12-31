@@ -2655,6 +2655,7 @@ main {
 
 
 /* Futuristic Aurora Background */
+
 main::after {
   content: "";
   position: absolute;
@@ -2662,23 +2663,24 @@ main::after {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 12% 25%,
-      rgba(0, 229, 207, 0.18), transparent 35%),
-    radial-gradient(ellipse at 85% 35%,
-      rgba(133, 42, 255, 0.20), transparent 38%),
+    radial-gradient(ellipse at 10% 30%,
+      rgba(0, 229, 207, 0.07), transparent 32%),
+    radial-gradient(ellipse at 90% 35%,
+      rgba(133, 42, 255, 0.10), transparent 35%),
     radial-gradient(ellipse at 50% 75%,
-      rgba(0, 130, 255, 0.10), transparent 40%);
-  filter: blur(25px);
+      rgba(0, 130, 255, 0.035), transparent 38%);
+  filter: blur(30px);
 }
+
 
 /* Soft neon light streaks */
 main .ambient-one {
-  opacity: 0.20;
+  opacity: 0.10;
   filter: blur(110px);
 }
 
 main .ambient-two {
-  opacity: 0.20;
+  opacity: 0.10;
   filter: blur(110px);
 }
 
