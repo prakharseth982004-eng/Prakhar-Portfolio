@@ -3275,31 +3275,26 @@ main .ambient-two {
   }
 }
 
-/* Contact Social Links Floating Animation */
-.contact-social-links a {
-  animation: contactFloat 3s ease-in-out infinite;
-  will-change: transform;
+/* RESTORE CONTACT SOCIAL ICON FLOATING */
+
+.contact-section .social-circle {
+  animation: socialFloat 3s ease-in-out infinite !important;
+  transform: translateY(0);
 }
 
-.contact-social-links a:nth-child(2) {
-  animation-delay: 0.3s;
+.contact-section .social-circle:nth-child(2) {
+  animation-delay: 0.4s;
 }
 
-.contact-social-links a:nth-child(3) {
-  animation-delay: 0.6s;
+.contact-section .social-circle:nth-child(3) {
+  animation-delay: 0.8s;
 }
 
-@keyframes contactFloat {
+@keyframes socialFloat {
   0%, 100% {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-7px);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .contact-social-links a {
-    animation: none;
+    transform: translateY(-8px);
   }
 }
