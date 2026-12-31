@@ -166,12 +166,12 @@ const resetTilt = (e) => {
             </a>
 
             <a
-              href="/Prakhar-Seth-Resume.pdf"
-              download="Prakhar-Seth-Resume.pdf"
-              className="secondary-btn"
-            >
-              ↓ Download Resume
-            </a>
+  href="/Prakhar_Seth_Resume.pdf"
+  download="Prakhar_Seth_Resume.pdf"
+  className="secondary-btn"
+>
+  ↓ Download Resume
+</a>
           </div>
         </div>
 
