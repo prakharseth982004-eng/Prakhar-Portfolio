@@ -3,16 +3,22 @@ import { useState, useRef } from "react";
 import "./App.css";
 import emailjs from "@emailjs/browser";
 
+
 const skills = [
-  { name: "React.js", icon: "⚛️" },
-  { name: "Node.js", icon: "🟢" },
-  { name: "JavaScript", icon: "🟨" },
-  { name: "Java", icon: "☕" },
-  { name: "MongoDB", icon: "🍃" },
-  { name: "SQL", icon: "🗄️" },
-  { name: "Python", icon: "🐍" },
-  { name: "GitHub", icon: "🐙" }
+  { name: "React.js", icon: "⚛️", category: "Frontend" },
+  { name: "JavaScript", icon: "🟨", category: "Frontend" },
+  { name: "HTML5", icon: "🌐", category: "Frontend" },
+  { name: "CSS3", icon: "🎨", category: "Frontend" },
+  { name: "Node.js", icon: "🟢", category: "Backend" },
+  { name: "Express.js", icon: "🚀", category: "Backend" },
+  { name: "Java", icon: "☕", category: "Programming" },
+  { name: "Python", icon: "🐍", category: "Programming" },
+  { name: "MongoDB", icon: "🍃", category: "Database" },
+  { name: "SQL", icon: "🗄️", category: "Database" },
+  { name: "Git", icon: "🔧", category: "Tools" },
+  { name: "GitHub", icon: "🐙", category: "Tools" }
 ];
+
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -234,21 +240,27 @@ const resetTilt = (e) => {
         </div>
       </section>
 
-      <section className="skills-strip" id="expertise">
-        <div className="skills-heading">
-          <span>MY TECH STACK</span>
-          <span>⌄</span>
-        </div>
+      
+<section className="skills-strip" id="expertise">
+  <div className="skills-heading">
+    <span>MY TECH STACK</span>
+    <span>12 TECHNOLOGIES</span>
+  </div>
 
-        <div className="skills-list">
-          {skills.map((skill) => (
-            <div className="skill-item" key={skill.name}>
-              <span>{skill.icon}</span>
-              {skill.name}
-            </div>
-          ))}
+  <div className="skills-list">
+    {skills.map((skill) => (
+      <div className="skill-item" key={skill.name}>
+        <div className="skill-icon">{skill.icon}</div>
+        <div className="skill-info">
+          <h3>{skill.name}</h3>
+          <span>{skill.category}</span>
         </div>
-      </section>
+        <span className="skill-indicator">✦</span>
+      </div>
+    ))}
+  </div>
+</section>
+
 
 
       <section className="journey-section" id="journey">
