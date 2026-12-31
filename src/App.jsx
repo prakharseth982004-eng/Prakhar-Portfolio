@@ -84,33 +84,7 @@ const resetTilt = (e) => {
   e.currentTarget.style.transform = "rotateX(0deg) rotateY(0deg)";
 };
 
-useEffect(() => {
-  const revealElements = document.querySelectorAll(
-    ".skills-strip, .journey-section, .projects-section, .certifications-section, .contact-section"
-  );
 
-  revealElements.forEach((element) => {
-    element.classList.add("reveal");
-  });
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("active");
-          observer.unobserve(entry.target);
-        }
-      });
-    },
-    {
-      threshold: 0.12,
-    }
-  );
-
-  revealElements.forEach((element) => observer.observe(element));
-
-  return () => observer.disconnect();
-}, []);
 
   return (
     <main>
