@@ -2653,3 +2653,37 @@ main {
   filter: drop-shadow(0 0 12px rgba(85, 232, 240, 0.4));
 }
 
+
+/* Futuristic Aurora Background */
+main::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 12% 25%,
+      rgba(0, 229, 207, 0.18), transparent 35%),
+    radial-gradient(ellipse at 85% 35%,
+      rgba(133, 42, 255, 0.20), transparent 38%),
+    radial-gradient(ellipse at 50% 75%,
+      rgba(0, 130, 255, 0.10), transparent 40%);
+  filter: blur(25px);
+}
+
+/* Soft neon light streaks */
+main .ambient-one {
+  opacity: 0.20;
+  filter: blur(110px);
+}
+
+main .ambient-two {
+  opacity: 0.20;
+  filter: blur(110px);
+}
+
+@media (max-width: 768px) {
+  main::after {
+    opacity: 0.7;
+  }
+}
