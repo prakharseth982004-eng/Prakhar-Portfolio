@@ -3322,3 +3322,12 @@ main .ambient-two {
     transition: none;
   }
 }
+
+/* EMERGENCY FIX - RESTORE WEBSITE VISIBILITY */
+
+.reveal,
+.reveal.active {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
