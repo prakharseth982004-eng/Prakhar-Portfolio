@@ -890,94 +890,126 @@ const resetTilt = (e) => {
   
   </section>
 
+
 <section className="contact-section" id="connect">
 
   <div className="contact-heading">
-    <h2>LET'S <span>CONNECT</span></h2>
+    <span className="contact-eyebrow">GET IN TOUCH</span>
+
+    <h2>
+      LET'S <span>CONNECT</span>
+    </h2>
+
     <p>
-      Have a project in mind? Let's create something amazing together.
+      Have a project in mind or an opportunity to discuss?
+      I'd love to hear from you. Let's create something amazing together.
     </p>
   </div>
 
   <div className="contact-content">
 
-    {/* Left Side */}
+    {/* LEFT SIDE */}
+    <div className="contact-info">
 
-    
-<div className="contact-info">
+      <div className="contact-intro">
+        <span className="contact-small-label">CONTACT DETAILS</span>
+        <h3>Let's start a conversation.</h3>
+        <p>
+          Feel free to reach out for collaborations,
+          opportunities or just a friendly hello.
+        </p>
+      </div>
 
- 
-    
-      
-<div className="social-links">
+      {/* SOCIAL LINKS */}
+      <div className="contact-social-links">
 
-  {/* GitHub */}
-  <a
-    href="https://github.com/prakharseth982004-eng"
-    target="_blank"
-    rel="noreferrer"
-    className="social-circle"
-    aria-label="GitHub"
-    title="GitHub"
-  >
-    <svg viewBox="0 0 24 24">
-      <path
-        fill="currentColor"
-        d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.06c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.51 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.28-2.62 5.23-5.11 5.5.4.35.75 1.03.75 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"
-      />
-    </svg>
-  </a>
+        <a
+          href="https://github.com/prakharseth982004-eng"
+          target="_blank"
+          rel="noreferrer"
+          className="social-circle"
+          aria-label="GitHub"
+          title="GitHub"
+        >
+          <svg viewBox="0 0 24 24">
+            <path
+              fill="currentColor"
+              d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.06c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.51 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.28-2.62 5.23-5.11 5.5.4.35.75 1.03.75 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"
+            />
+          </svg>
+        </a>
 
-  {/* Phone */}
-  <a
-    href="tel:7880420449"
-    className="social-circle"
-    aria-label="Call Phone"
-    title="Call 7880420449"
-  >
-    ☎
-  </a>
+        <a
+          href="tel:7880420449"
+          className="social-circle"
+          aria-label="Call Phone"
+          title="Call 7880420449"
+        >
+          ☎
+        </a>
 
-  {/* LinkedIn */}
-  <a
-    href="https://www.linkedin.com/in/prakhar-seth-om/"
-    target="_blank"
-    rel="noreferrer"
-    className="social-circle linkedin-circle"
-    aria-label="LinkedIn"
-    title="LinkedIn"
-  >
-    in
-  </a>
+        <a
+          href="https://www.linkedin.com/in/prakhar-seth-om/"
+          target="_blank"
+          rel="noreferrer"
+          className="social-circle linkedin-circle"
+          aria-label="LinkedIn"
+          title="LinkedIn"
+        >
+          in
+        </a>
 
-</div>
+      </div>
 
-     
+      {/* EMAIL CARD */}
+      <div className="contact-info-card">
+        <div className="contact-icon email-icon">✉</div>
 
-  <div className="contact-info-card">
-    <div className="contact-icon email-icon">✉</div>
-    <div className="contact-details">
-      <h3>Email</h3>
-      <p>prakharseth982004@gmail.com</p>
+        <div className="contact-details">
+          <span>DROP ME AN EMAIL</span>
+          <h3>Email</h3>
+          <p>prakharseth982004@gmail.com</p>
+        </div>
+
+        <span className="contact-card-arrow">↗</span>
+      </div>
+
+      {/* LOCATION CARD */}
+      <div className="contact-info-card">
+        <div className="contact-icon location-icon">⌖</div>
+
+        <div className="contact-details">
+          <span>BASED IN</span>
+          <h3>Location</h3>
+          <p>Jhansi, Uttar Pradesh, India</p>
+        </div>
+
+        <span className="contact-card-arrow">↗</span>
+      </div>
+
+      <div className="contact-availability">
+        <span className="contact-live-dot"></span>
+        Available for opportunities
+      </div>
+
     </div>
-  </div>
-
-  <div className="contact-info-card">
-    <div className="contact-icon location-icon">⌖</div>
-    <div className="contact-details">
-      <h3>Location</h3>
-      <p>Jhansi, Uttar Pradesh, India</p>
-    </div>
-  </div>
-
-</div>
 
 
-    {/* Right Side - Contact Form */}
-
+    {/* RIGHT SIDE - CONTACT FORM */}
     <div className="contact-form-card">
 
-      <h3>SEND A MESSAGE</h3>
+      <div className="form-card-heading">
+        <div>
+          <span>HAVE A PROJECT?</span>
+          <h3>Send Me a Message</h3>
+        </div>
+
+        <div className="form-heading-icon">✉</div>
+      </div>
+
+      <p className="form-description">
+        Fill out the form below and I'll get back to you as soon as possible.
+      </p>
 
       <form
         className="contact-form"
@@ -1003,7 +1035,7 @@ const resetTilt = (e) => {
           <input
             type="email"
             name="from_email"
-            placeholder="Enter your email"
+            placeholder="Enter your email address"
             required
             disabled={sending}
           />
@@ -1015,7 +1047,7 @@ const resetTilt = (e) => {
           <textarea
             name="message"
             rows="5"
-            placeholder="Write your message here..."
+            placeholder="Tell me about your project or opportunity..."
             required
             disabled={sending}
           ></textarea>
@@ -1027,8 +1059,7 @@ const resetTilt = (e) => {
           disabled={sending}
         >
           {sending ? "Sending..." : "Send Message"}
-
-          {!sending && <span>➤</span>}
+          {!sending && <span>↗</span>}
         </button>
 
         {formStatus && (
@@ -1039,11 +1070,17 @@ const resetTilt = (e) => {
 
       </form>
 
+      <div className="form-footer-note">
+        <span>🔒</span>
+        Your information stays private.
+      </div>
+
     </div>
 
   </div>
 
 </section>
+
 
       
 <footer className="main-footer">
